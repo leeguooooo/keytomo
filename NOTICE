@@ -1,0 +1,9 @@
+KeyTomo
+Copyright 2026 leeguooooo. All rights not granted in LICENSE are reserved.
+Free for personal and other noncommercial use. Commercial use, redistribution and
+modified versions need permission: https://github.com/leeguooooo/keytomo/issues
+
+Third-party parts keep their own terms and are not covered by LICENSE:
+- ui/words.js: EFF Long Wordlist, (c) Electronic Frontier Foundation, CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+- runtime/node (command line packages): Node.js, see runtime/LICENSE
